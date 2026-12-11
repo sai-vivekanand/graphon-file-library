@@ -2,6 +2,16 @@
 
 A local, single-user file library built with Next.js, TypeScript, and SQLite. Upload directly to private Graphon storage, open or download files, and search their contents after indexing finishes.
 
+## Demo Screenshots
+
+### Upload & Live Indexing Status
+![Upload and file library view](public/uploads.png)
+
+### Hybrid / Keyword Search with Hydrated Passages
+![Search results with matched passages and page no.s](public/search.png)
+
+![Search results with matched image, passages and page no.s](public/search_pic_meaning.png)
+
 ## Run
 
 ```sh
