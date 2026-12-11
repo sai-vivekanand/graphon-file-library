@@ -5,12 +5,12 @@ A local, single-user file library built with Next.js, TypeScript, and SQLite. Up
 ## Demo Screenshots
 
 ### Upload & Live Indexing Status
-![Upload and file library view](public/uploads.png)
+![Upload and file library view](public/uploads.jpg)
 
 ### Hybrid / Keyword Search with Hydrated Passages
-![Search results with matched passages and page no.s](public/search.png)
+![Search results with matched passages and page no.s](public/search.jpg)
 
-![Search results with matched image, passages and page no.s](public/search_pic_meaning.png)
+![Search results with matched image, passages and page no.s](public/search_pic_meaning.jpg)
 
 ## Run
 
