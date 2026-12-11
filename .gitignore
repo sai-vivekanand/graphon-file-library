@@ -1,7 +1,7 @@
 # See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
 
 # dependencies
-/node_modules
+node_modules/
 /.pnp
 .pnp.*
 .yarn/*
@@ -14,7 +14,7 @@
 /coverage
 
 # next.js
-/.next/
+.next/
 /out/
 
 # production
@@ -30,8 +30,9 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
+# env files (only the placeholder example is committed)
 .env*
+!/.env.example
 
 # vercel
 .vercel
@@ -39,3 +40,25 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Local app records and browser test artifacts
+/data/
+/test-results/
+/playwright-report/
+
+# SQLite databases and sidecar files, wherever they are created
+*.db
+*.sqlite*
+*.db-wal
+*.db-shm
+*.db-journal
+
+# Temporary documents and test PDFs
+/tmp/
+/temp/
+/tmp-docs/
+/temp-docs/
+*.tmp
+*.temp
+~$*
+*.pdf

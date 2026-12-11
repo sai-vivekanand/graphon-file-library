@@ -1,0 +1,9 @@
+Graphon File Library — Sample Document
+
+Project Aurora is a neighborhood garden initiative. Its launch date is April 18, 2027.
+The project coordinator is Maya Chen. The garden will grow tomatoes, basil, and sunflowers.
+The volunteer orientation begins at 9:30 AM at the east gate.
+
+Verification phrase: amber-lantern-orchard-7319
+This UTF-8 file includes Unicode: café, naïve, 東京, and a leaf 🌿.
+This document verifies direct browser upload, download integrity, and searchable content.

@@ -1,0 +1,9 @@
+export const WORKSPACE_ID = 'wsp8sboo28ctds1';
+export const S3_ENDPOINT = 'https://wsp8sboo28ctds1.storage.graphon.sh';
+export const GRAPHON_API_ORIGIN = 'https://api.graphon.ai';
+export const BUCKET = 'graphon-file-library-dev';
+export const BUCKET_ID = 'bktTsl7u8lEu5';
+export const OWNER_ID = 'local-owner';
+export const KEY_PREFIX = `users/${OWNER_ID}/uploads/`;
+export const MAX_FILE_BYTES = 100 * 1024 * 1024;
+export const URL_TTL_SECONDS = 300;
